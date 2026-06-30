@@ -1,0 +1,134 @@
+{
+  "project": "Eetcafé Lio",
+  "theme": "LIGHT",
+  "archetype": "1 (Organic & Earthy)",
+  "language": "nl",
+  "design_philosophy": {
+    "vibe": "Warm, cozy, sensory, and inviting.",
+    "core_principles": [
+      "Organic over synthetic: Use wood tones, deep browns, and warm beige to create a physical, earthy feel.",
+      "Generous spacing: Allow the typography and images to breathe. Tension through asymmetry.",
+      "High-contrast elegance: Dark espresso text against pale linen backgrounds."
+    ]
+  },
+  "typography": {
+    "primary_font": "Playfair Display",
+    "primary_font_role": "Headings and Brand/Logo. Use tracking-tight for sizes above text-3xl.",
+    "secondary_font": "Work Sans",
+    "secondary_font_role": "Body, labels, and small text. Clean and legible.",
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl font-black tracking-tight leading-none",
+      "h2": "text-3xl sm:text-4xl font-bold tracking-tight",
+      "h3": "text-xl sm:text-2xl font-semibold",
+      "body": "text-base sm:text-lg leading-relaxed text-[#594A42]",
+      "small_caps": "text-sm tracking-[0.2em] uppercase font-semibold text-[#8B5A2B]"
+    }
+  },
+  "colors": {
+    "background_primary": "#FDFBF7",
+    "background_secondary": "#EAE0D5",
+    "primary": "#4A3B32",
+    "primary_foreground": "#FFFFFF",
+    "secondary": "#8B5A2B",
+    "secondary_foreground": "#FFFFFF",
+    "text_primary": "#2A2421",
+    "text_secondary": "#594A42",
+    "border": "#D5C5B5",
+    "surface": "#F4EDE4"
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-6 sm:px-8 lg:px-12",
+    "section_padding": "py-20 sm:py-32",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-12 gap-8",
+    "border_radius": "rounded-xl"
+  },
+  "components": {
+    "buttons": "bg-[#4A3B32] text-white px-8 py-3 rounded-full font-medium transition-all hover:bg-[#8B5A2B] hover:-translate-y-1 shadow-sm",
+    "cards": "bg-[#F4EDE4] rounded-xl p-8 border border-[#D5C5B5]/50 shadow-sm",
+    "navigation": "fixed w-full z-50 backdrop-blur-xl bg-[#FDFBF7]/80 border-b border-[#D5C5B5]/40 transition-all duration-300",
+    "hero_overlay": "bg-black/40"
+  },
+  "pages": {
+    "home": {
+      "path": "/",
+      "sections": [
+        {
+          "name": "Hero",
+          "layout": "Full height (min-h-[90vh]), background image with overlay, centered text.",
+          "content": "H1: 'Welkom bij Eetcafé Lio', Subtitle: 'Een warme plek voor goed eten en gezelligheid.', CTA: 'Ontdek ons verhaal'",
+          "image": "https://images.unsplash.com/photo-1764175761426-d45812365326?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHw0fHxjb3p5JTIwY2FmZSUyMGludGVyaW9yJTIwd2FybSUyMGxpZ2h0aW5nfGVufDB8fHx8MTc4Mjg1MTQ4NXww&ixlib=rb-4.1.0&q=85"
+        },
+        {
+          "name": "Intro / Welcome",
+          "layout": "Grid 2 columns (md:grid-cols-2). Left: Text. Right: Image. Use generous gap.",
+          "content": "Title: 'Jouw huiskamer in de stad.', Text about the cozy atmosphere.",
+          "image": "https://images.unsplash.com/photo-1501843508755-af0829d48618?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBmb29kJTIwd29vZGVuJTIwdGFibGUlMjBydXN0aWN8ZW58MHx8fHwxNzgyODUxNDg1fDA&ixlib=rb-4.1.0&q=85"
+        },
+        {
+          "name": "Info Bento",
+          "layout": "Bento grid (Mode A/B hybrid). 3 cards: Opening Hours, Location, Contact. Container should have background_secondary.",
+          "content": "Opening hours table, Address, Phone/Email."
+        }
+      ]
+    },
+    "about": {
+      "path": "/over-ons",
+      "sections": [
+        {
+          "name": "Header",
+          "layout": "pt-40 pb-20 bg-[#EAE0D5] text-center",
+          "content": "H1: 'Ons Verhaal'"
+        },
+        {
+          "name": "Story & Ambiance",
+          "layout": "Asymmetric text and image layout. e.g., grid with col-span variations.",
+          "content": "How Lio started, the love for authentic food and a cozy environment.",
+          "images": [
+            "https://images.unsplash.com/photo-1691067987594-b1b7f84ba55a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxjb3p5JTIwY2FmZSUyMGludGVyaW9yJTIwd2FybSUyMGxpZ2h0aW5nfGVufDB8fHx8MTc4Mjg1MTQ4NXww&ixlib=rb-4.1.0&q=85",
+            "https://images.unsplash.com/photo-1580579026987-a06c0f0ea1ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxhbXN0ZXJkYW0lMjBjYWZlJTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzgyODUxNDkzfDA&ixlib=rb-4.1.0&q=85"
+          ]
+        }
+      ]
+    }
+  },
+  "media": {
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1764175761426-d45812365326?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHw0fHxjb3p5JTIwY2FmZSUyMGludGVyaW9yJTIwd2FybSUyMGxpZ2h0aW5nfGVufDB8fHx8MTc4Mjg1MTQ4NXww&ixlib=rb-4.1.0&q=85",
+        "description": "Warm lit cozy cafe interior with hanging lanterns",
+        "category": "Hero Background"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1501843508755-af0829d48618?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBmb29kJTIwd29vZGVuJTIwdGFibGUlMjBydXN0aWN8ZW58MHx8fHwxNzgyODUxNDg1fDA&ixlib=rb-4.1.0&q=85",
+        "description": "White coffee mug on rustic wooden table",
+        "category": "Welcome Section / Detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1691067987594-b1b7f84ba55a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxjb3p5JTIwY2FmZSUyMGludGVyaW9yJTIwd2FybSUyMGxpZ2h0aW5nfGVufDB8fHx8MTc4Mjg1MTQ4NXww&ixlib=rb-4.1.0&q=85",
+        "description": "Overhead view of wooden tables in a restaurant",
+        "category": "About Us Interior"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580579026987-a06c0f0ea1ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxhbXN0ZXJkYW0lMjBjYWZlJTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzgyODUxNDkzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "People sitting outside an Amsterdam cafe",
+        "category": "About Us Exterior / Vibes"
+      }
+    ]
+  },
+  "testing_attributes": {
+    "requirements": "All interactive elements and key information must have data-testid attributes.",
+    "examples": [
+      "data-testid='nav-home-link'",
+      "data-testid='nav-about-link'",
+      "data-testid='hero-cta-button'",
+      "data-testid='footer-contact-info'"
+    ]
+  },
+  "technical_notes": {
+    "icons_library": "lucide-react",
+    "animation_library": "framer-motion",
+    "routing": "react-router-dom",
+    "styling": "Tailwind CSS with arbitrary values or custom theme config",
+    "file_type": "Javascript (.js/.jsx) no TypeScript"
+  }
+}
